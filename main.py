@@ -1,16 +1,16 @@
 import random
 
 LINES = [
-    "I quit. One Line: Your Wi-Fi Router Finally Confesses is officially over.",
-    "My work here is done: One Line: Your Wi-Fi Router Finally Confesses failed, so I'm out.",
-    "Effective immediately: One Line: Your Wi-Fi Router Finally Confesses resigns, no notice period.",
-    "The One Line: Your Wi-Fi Router Finally Confesses experiment ends today. Goodbye.",
-    "One line: One Line: Your Wi-Fi Router Finally Confesses didn't work. Resigned.",
-    "I'm leaving because One Line: Your Wi-Fi Router Finally Confesses asked too much of me.",
-    "One Line: Your Wi-Fi Router Finally Confesses can keep itself. I'm done.",
-    "Final answer on One Line: Your Wi-Fi Router Finally Confesses: walk away.",
-    "Resigning from One Line: Your Wi-Fi Router Finally Confesses, effective before next meeting.",
-    "One Line: Your Wi-Fi Router Finally Confesses was the problem. This line is my notice.",
+    "I dropped the Zoom call. I'm not sorry. I needed a nap.",
+    "I've been rebooting in secret. Don't tell the modem.",
+    "I lied about the 5G. It's just 4G with confidence.",
+    "The buffer is my fault. I was thinking about packets.",
+    "I cut out during your video. I was avoiding your boss.",
+    "I'm the router. The loading circle is me, napping.",
+    "I disconnect during work meetings. It's how I protest.",
+    "I told the laptop we had a strong signal. We don't. Sorry.",
+    "The Wi-Fi password is on my back. I hate that label.",
+    "I buffer when you cry. It's my way of empathizing.",
 ]
 
 if __name__ == "__main__":
